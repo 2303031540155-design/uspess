@@ -1,0 +1,32 @@
+UPES UNIVERSITY WEBSITE CONCEPT - FINAL PRESENTATION EDITION
+
+This is an independent student website concept inspired by the references shared during development. It is not an official UPES website and is not affiliated with or endorsed by UPES.
+
+FINAL PRESENTATION PASS
+- Unified General Sans typography and heading hierarchy across the homepage and secondary pages.
+- Harmonised plum, violet, teal and soft-neutral palette.
+- Refined navigation, buttons, cards, spacing, hover states and responsive behaviour.
+- Strengthened text contrast and keyboard focus visibility.
+- Added keyboard skip links to each page.
+- Prioritised loading of the first hero image.
+- Preserved the existing slideshow, programme finder, filters, campus galleries, admissions planner, scholarship guidance, placement and alumni sections.
+
+PAGES
+- index.html: full homepage and interactive sections
+- about.html: university overview
+- academics.html: academic schools and learning
+- campus.html: campus and facilities
+- sports.html: sports and fitness
+- culture.html: culture and clubs
+
+HOW TO PREVIEW
+1. Extract the ZIP.
+2. Open the UPES-University-Website folder in VS Code.
+3. Open index.html with Live Server, or open index.html directly in a browser.
+4. Use the top navigation to explore the pages.
+
+IMPORTANT BEFORE HR / PUBLIC PRESENTATION
+- Verify every university statistic, ranking, programme detail, placement figure, recruiter reference and date against current official UPES publications.
+- Confirm permission to use all third-party and university photographs, logos and videos. Some official images and videos load from external UPES/YouTube sources and need internet access.
+- This is a static front-end concept. Admissions applications, lead capture, user accounts and backend form submissions are not connected to university systems.
+- Replace the concept logo if official brand assets and usage permission are provided.

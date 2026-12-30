@@ -1,0 +1,13 @@
+UPES EDITORIAL / PINTEREST-INSPIRED VISUAL REDESIGN
+==================================================
+
+Design direction:
+- Deep blue-green, warm ivory, muted rose, soft stone and restrained antique gold.
+- DM Sans for readable interface/body text; Playfair Display for editorial headlines.
+- More generous whitespace and clearer section rhythm.
+- More intentional image treatments, curved hero image, stronger photography crops and editorial overlays.
+- Refined placement, faculty, map, programme, research, campus and story sections.
+- Responsive layouts for mobile and tablet, including the existing interactive carousel.
+- Shared inner-page styling updated to match the homepage visual system.
+
+The project remains an independent UPES website concept. Official university information should be checked against UPES before publication. The visual redesign does not imply official endorsement.

@@ -1,0 +1,22 @@
+FINAL WEBSITE POLISH
+
+This update is based on the latest governance-portrait version.
+
+Changes:
+- Unified General Sans typography and refined type hierarchy across all pages.
+- Standardised colour tokens, section spacing, card radii and shadow depth.
+- Improved navigation dropdowns, keyboard focus visibility and skip-to-content styling.
+- Refined button sizing, hover states and touch targets.
+- Improved responsive spacing and navigation behaviour for tablet and mobile widths.
+- Standardised secondary-page feature image proportions and card presentation.
+- Added lazy loading and async decoding to non-priority images.
+- Added safe rel attributes to links opening new tabs.
+- Preserved existing sections, slideshow functionality, local images and page structure.
+
+Project status:
+- Six HTML pages included.
+- Local asset and internal-link audit passed.
+- Duplicate ID audit passed.
+- JavaScript syntax check passed.
+- External fonts, Bootstrap, Font Awesome, embedded video and linked official images require internet access.
+- This remains an independent UPES website concept, not an official UPES website or admissions system.

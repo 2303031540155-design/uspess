@@ -1,0 +1,13 @@
+UPES UNIVERSITY WEBSITE CONCEPT - FINAL VISUAL POLISH
+
+This update focuses on consistent typography, stronger colour contrast, a more balanced page rhythm, refined navigation, clearer section hierarchy, improved cards, better mobile spacing and more deliberate backgrounds for previously plain sections.
+
+Also repaired two admissions links that pointed to a missing #enquire target. They now open the official UPES contact page in a new tab. The placement disclaimer and recruiter band markup was corrected to avoid invalid nested block elements.
+
+Project status:
+- Independent student concept, not an official UPES website.
+- Review all institutional statistics, programme details, claims and imagery rights before public use.
+- External fonts, icons, Bootstrap and embedded YouTube videos require an internet connection.
+- Enquiry forms and backend integrations are not included in this static concept.
+
+Open index.html to preview the site.

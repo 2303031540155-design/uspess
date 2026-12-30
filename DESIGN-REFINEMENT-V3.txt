@@ -1,0 +1,5 @@
+UPES DESIGN REFINEMENT V3
+
+This pass improves the full page rhythm rather than only the hero: alternating light editorial and dark feature sections, refined typography, consistent card depth, hover image treatment, clearer content measure, accessibility focus states and mobile spacing.
+
+No institutional statistics or dates have been invented. Confirm all official claims and image permissions before publication.

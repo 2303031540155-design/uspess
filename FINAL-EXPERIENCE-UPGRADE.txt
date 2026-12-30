@@ -1,0 +1,23 @@
+UPES EXPERIENCE UPGRADE
+
+This update builds on the Colour Pop Experience project.
+
+Added:
+- Hero admissions enquiry card with name, mobile, email and programme-interest fields.
+- The enquiry form validates in the browser and prepares an email to enrollments@upes.ac.in. It does not transmit or store data on a server.
+- Save controls on the Moments Worth Saving / inspiration pinboard. Saved state is stored locally in the visitor's browser.
+- Open Graph and Twitter sharing metadata.
+- Mobile sticky Call / Apply now bar using the published UPES toll-free number and official admissions portal.
+- Mobile programme cards become a horizontal swipe row with snap points; filters remain swipeable.
+- Hero enquiry card, buttons, inputs and mobile spacing receive dedicated responsive styling.
+
+Already present and retained:
+- Dark hero, colour-pop ticker, welcome sticker, gradient headline, scroll progress bar.
+- Moments / pinboard masonry gallery and filters.
+- Campus calendar event cards (dates shown as TBA until official dates are confirmed).
+- Programme finder, placement highlights, recruiter wordmark strip, application roadmap, FAQ and admissions planner.
+
+Accuracy notes:
+- No unverified scholarship percentages have been invented. Scholarship amounts and eligibility change by programme and intake; visitors are directed to the current official policy.
+- The event cards use TBA dates until confirmed by official UPES announcements.
+- This is an independent front-end concept, not an official UPES admissions system. The enquiry form uses the visitor's email client; there is no server-side lead capture.

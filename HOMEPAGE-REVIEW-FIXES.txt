@@ -1,0 +1,21 @@
+UPES WEBSITE — HOMEPAGE REVIEW FIXES
+=====================================
+
+Applied from the supplied review:
+- The "See what's possible" / "Explore outcomes" journey card now links to placements.html.
+- Removed the repeated aerial image from the "Your next chapter starts here" inspiration card.
+- Confirmed the Spandan highlights video embed is already present and retained it.
+- Replaced generic school-card links with individual anchors into the matching school cards on academics.html.
+- Kept the visible Search button; hid the Ctrl+K keyboard hint on smaller touch screens.
+- Removed visible illustrative student/alumni placeholder figures and the "verify before launch" note.
+- Changed logo image alt text to "UPES university emblem and wordmark".
+- Replaced visible draft footer wording with a transparent student-project disclosure.
+
+Notes:
+- The Spandan embed still depends on YouTube availability and network access.
+- School links now open the corresponding school card on academics.html. They are internal exploration links, not official programme application pages.
+- The website is an independent student project and is not an official UPES website.
+- Other observations about SSPU, VPSM, Uttaranchal University and JNU refer to separate sites and were not modified in this UPES project.
+
+Run:
+Extract the ZIP, open the project folder in VS Code, and start index.html with Live Server.

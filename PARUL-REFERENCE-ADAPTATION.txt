@@ -1,0 +1,38 @@
+PARUL UNIVERSITY REFERENCE ADAPTATION FOR THE UPES CONCEPT SITE
+==============================================================
+
+The pasted HTML is a full production WordPress homepage. It includes WordPress,
+Contact Form 7, analytics/tracking, CRM endpoints, server-rendered content, and
+third-party plugin dependencies. Those parts cannot be pasted into this standalone
+HTML/CSS/JavaScript/Bootstrap project as-is and would not function without the
+original Parul site's backend.
+
+The following design patterns were adapted for this UPES concept website:
+- Large multi-image hero slideshow with timed fade transitions and manual indicators.
+- Layered dark gradient over campus photography to preserve readable white typography.
+- Continuous recruiter/company wordmark marquee already present in the previous update.
+- Faculty profile carousel already present in the previous update.
+- Dedicated enquiry form section and fixed enquiry tab linking to it.
+- Richer alternating section palette, inspired by the visual energy of the reference
+  while keeping a distinct UPES concept identity.
+
+Palette:
+- Midnight plum: #100B24
+- Deep violet: #28164D
+- Lilac: #A67BD5
+- Electric cyan: #38DCE8
+- Warm gold: #FFC45E
+- Soft lavender-white: #F8F5FC
+
+Images:
+- Hero slideshow uses the locally supplied campus photos in the images folder.
+- No AI-generated images or AI branding marks were added.
+- Remote faculty photos and profile links remain sourced from the official UPES directory.
+
+Enquiry:
+- The existing enquiry form validates fields in the browser only.
+- The floating Enquire Now tab scrolls to the enquiry section.
+- It does not transmit or store personal details. Connect it to an authorised admissions
+  CRM/backend before using it to collect real student enquiries.
+
+Run the project using Live Server from index.html.

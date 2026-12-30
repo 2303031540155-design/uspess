@@ -1,0 +1,36 @@
+REFERENCE-INSPIRED UPES LANDING PAGE
+====================================
+
+This update uses the public Parul University homepage as a reference for interaction
+patterns and information architecture. It does not reproduce Parul University's branding,
+copy, logo, or proprietary photography.
+
+New elements:
+- Top utility bar with admissions helpline, visit campus, request information and apply links.
+- Sticky white navigation with a more institutional presentation.
+- Four-slide hero image carousel using the existing local campus photographs in /images.
+- Automatic slide change every 5.2 seconds.
+- Manual previous/next controls, slide dots, pause/play, touch swipe, hover pause,
+  and pause when the browser tab is hidden.
+- Animated university highlights ticker; pauses on hover.
+- Programme discovery search connected to the academic school filter.
+- Institutional feature/credibility band for academics, research, student experience,
+  and career preparation.
+- Updated page title and search description.
+- Responsive layouts and reduced-motion support.
+
+Images:
+- No AI-generated images were added.
+- The slideshow uses the four photographs already included in the project:
+  u1.jpg, u2.jpg, u3.webp and u4.webp.
+- Replace these with approved, high-resolution UPES photographs before public launch
+  if the university supplies a media library.
+
+Existing one-page sections, admissions enquiry flow, scholarship checker, placement
+stories, campus map, gallery and other interactions are retained.
+
+Before publication:
+- Confirm official university brand assets and permissions.
+- Confirm admissions, contact, placement and programme information.
+- Connect enquiry forms to an approved admissions CRM/backend if direct lead capture
+  is required. The current enquiry experience prepares an email draft for the visitor.

@@ -1,0 +1,333 @@
+/* Admissions landing page: UPES navy, electric blue, lime, coral and lilac */
+.admissions-page{--ad-navy:#17213b;--ad-blue:#405cf5;--ad-lime:#d8f45a;--ad-coral:#ff6b62;--ad-lilac:#b8a6ff;--ad-paper:#f7f7f2;--ad-ink:#1c2a3b;background:var(--ad-paper);color:var(--ad-ink)}
+.admissions-page .site-header{position:sticky;top:0;z-index:100}
+.ad-hero{min-height:680px;padding:44px clamp(20px,6vw,96px) 58px;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(360px,.88fr);gap:clamp(32px,6vw,90px);align-items:center;background:#f7f7f2}
+.ad-hero-image{position:relative;min-height:560px;height:100%;overflow:hidden;border-radius:230px 230px 4px 4px;background:var(--ad-navy);box-shadow:16px 16px 0 rgba(216,244,90,.75)}
+.ad-hero-image:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,33,59,.05),rgba(23,33,59,.65))}
+.ad-hero-image>img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover}
+.ad-image-caption{position:absolute;z-index:1;left:24px;right:24px;bottom:24px;background:#fff;padding:22px 24px;max-width:380px;border-left:5px solid var(--ad-coral)}
+.ad-image-caption span,.ad-kicker{display:block;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#7d6674}
+.ad-image-caption strong{display:block;margin-top:8px;font-size:clamp(18px,2vw,24px);line-height:1.2;color:var(--ad-navy)}
+.ad-hero-copy{max-width:600px;padding:22px 0}
+.ad-hero-copy h1,.ad-section h2,.ad-ranking-copy h2,.ad-recruiter-head h2,.ad-why-copy h2,.ad-final-cta h2{font-size:clamp(48px,6.2vw,82px);line-height:.99;letter-spacing:-.065em;color:var(--ad-navy);margin:18px 0 22px}
+.ad-hero-copy h1 em,.ad-section h2 em,.ad-ranking-copy h2 em,.ad-recruiter-head h2 em,.ad-why-copy h2 em,.ad-final-cta h2 em{font-family:"Playfair Display",serif;font-weight:500;color:#b56c72}
+.ad-hero-copy>p:not(.ad-kicker){font-size:17px;line-height:1.75;max-width:48ch;color:#4e5a69}
+.ad-hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:30px}
+.ad-button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 22px;text-decoration:none;font-size:14px;font-weight:800;transition:transform .2s,background .2s}
+.ad-button:hover{transform:translateY(-3px)}
+.ad-button-dark{background:var(--ad-navy);color:#fff}
+.ad-button-light{background:var(--ad-lime);color:var(--ad-navy)}
+.ad-text-link{font-weight:800;font-size:14px;color:var(--ad-navy);text-decoration:none;border-bottom:1px solid var(--ad-coral);padding:8px 0}
+.ad-hero-note{display:flex;align-items:center;gap:10px;margin-top:34px;font-size:12px;line-height:1.5;color:#687282}
+.ad-hero-note span{width:8px;height:8px;border-radius:50%;background:var(--ad-coral);flex:none}
+.ad-section-nav{position:sticky;top:78px;z-index:80;display:flex;justify-content:center;gap:clamp(16px,3vw,42px);padding:16px 20px;background:#fff;border-top:1px solid #e5e6e4;border-bottom:1px solid #e5e6e4;overflow-x:auto;white-space:nowrap}
+.ad-section-nav a{font-size:12px;font-weight:800;color:var(--ad-navy);text-decoration:none}
+.ad-section-nav a:hover{color:var(--ad-blue)}
+.ad-section{padding:clamp(64px,8vw,112px) clamp(20px,7vw,110px)}
+.ad-section-heading{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end;margin-bottom:44px}
+.ad-section h2,.ad-ranking-copy h2,.ad-recruiter-head h2,.ad-why-copy h2,.ad-final-cta h2{font-size:clamp(42px,5.2vw,68px);margin:14px 0 0}
+.ad-section-heading>p{max-width:52ch;margin:0 0 5px;font-size:16px;line-height:1.75;color:#5c6672}
+.ad-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ad-feature-card{min-height:270px;padding:26px;display:flex;flex-direction:column;align-items:flex-start}
+.ad-feature-card-lime{background:var(--ad-lime)}
+.ad-feature-card-lilac{background:var(--ad-lilac)}
+.ad-feature-card-coral{background:var(--ad-coral)}
+.ad-card-index{font-size:11px;font-weight:800;letter-spacing:.12em}
+.ad-feature-card h3{font-size:26px;line-height:1.1;margin:40px 0 10px;color:var(--ad-navy)}
+.ad-feature-card p{font-size:14px;line-height:1.65;max-width:38ch;margin:0 0 20px}
+.ad-feature-card a{margin-top:auto;font-size:13px;font-weight:800;color:var(--ad-navy);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.ad-rankings{padding:clamp(58px,8vw,105px) clamp(20px,7vw,110px);display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;background:var(--ad-navy);color:#fff;overflow:hidden}
+.ad-ranking-copy .ad-kicker{color:var(--ad-lime)}
+.ad-ranking-copy h2{color:#fff}
+.ad-ranking-copy h2 em{color:#f4a5a0}
+.ad-ranking-copy>p:not(.ad-kicker){max-width:52ch;font-size:16px;line-height:1.75;color:#d6dce8;margin:22px 0 28px}
+.ad-ranking-art{min-height:340px;position:relative;display:grid;place-items:center}
+.ad-ranking-orbit{width:min(320px,70vw);aspect-ratio:1;border:1px solid rgba(216,244,90,.55);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 28px rgba(184,166,255,.08),0 0 0 58px rgba(255,107,98,.08);transform:rotate(-8deg)}
+.ad-ranking-orbit span{font-size:13px;font-weight:800;letter-spacing:.2em;color:var(--ad-lime)}
+.ad-ranking-orbit b{font-family:"Playfair Display",serif;font-size:36px;line-height:1.1;margin:14px 0}
+.ad-ranking-orbit small{font-size:10px;letter-spacing:.2em;color:#d7dceb}
+.ad-ranking-sticker{position:absolute;right:8%;bottom:10%;background:var(--ad-coral);color:var(--ad-navy);padding:18px 20px;font-size:13px;line-height:1.15;font-weight:900;transform:rotate(8deg)}
+.ad-placement-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px}
+.ad-placement-photo{position:relative;min-height:420px;overflow:hidden;background:var(--ad-navy)}
+.ad-placement-photo img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover}
+.ad-placement-photo:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(23,33,59,.85))}
+.ad-placement-photo>div{position:absolute;z-index:1;left:26px;bottom:26px;color:#fff}
+.ad-placement-photo span{font-size:11px;letter-spacing:.15em;font-weight:800}
+.ad-placement-photo strong{display:block;font-size:clamp(22px,3vw,34px);margin-top:8px}
+.ad-placement-info{background:#e9eaf2;padding:28px;display:flex;flex-direction:column;justify-content:center}
+.ad-placement-stat{display:flex;align-items:center;gap:20px;padding:22px 0;border-bottom:1px solid #cbd0dc}
+.ad-placement-stat strong{font-family:"Playfair Display",serif;font-size:34px;color:#b56c72}
+.ad-placement-stat span{font-size:16px;font-weight:700;color:var(--ad-navy)}
+.ad-placement-info .ad-text-link{align-self:flex-start;margin-top:25px}
+.ad-recruiters{padding:70px 0 62px;background:#fff;overflow:hidden}
+.ad-recruiter-head{padding:0 clamp(20px,7vw,110px);display:grid;grid-template-columns:1fr 1fr;column-gap:40px;align-items:end}
+.ad-recruiter-head .ad-kicker{grid-column:1/-1}
+.ad-recruiter-head h2{font-size:clamp(38px,4.6vw,58px)}
+.ad-recruiter-head>p:last-child{font-size:15px;line-height:1.7;color:#5c6672;max-width:48ch}
+.ad-recruiter-window{margin-top:38px;overflow:hidden;border-top:1px solid #e5e6e4;border-bottom:1px solid #e5e6e4;padding:24px 0}
+.ad-recruiter-track{display:flex;align-items:center;gap:48px;width:max-content;animation:ad-marquee 34s linear infinite}
+.ad-recruiter-track span{font-size:clamp(19px,2.2vw,28px);font-weight:800;letter-spacing:-.04em;color:#27334b;opacity:.85}
+.ad-recruiters:hover .ad-recruiter-track{animation-play-state:paused}
+@keyframes ad-marquee{to{transform:translateX(-50%)}}
+.ad-programmes{background:#f0f0eb}
+.ad-programme-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:32px}
+.ad-programme-grid>a{position:relative;min-height:320px;overflow:hidden;background:var(--ad-navy);color:#fff;text-decoration:none}
+.ad-programme-grid>a:after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,rgba(14,22,42,.9))}
+.ad-programme-grid img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;transition:transform .5s}
+.ad-programme-grid>a:hover img{transform:scale(1.05)}
+.ad-programme-grid span,.ad-programme-grid h3{position:absolute;z-index:1;left:20px;right:20px}
+.ad-programme-grid span{bottom:68px;font-size:10px;letter-spacing:.15em;font-weight:800}
+.ad-programme-grid h3{bottom:20px;margin:0;font-size:22px;line-height:1.2}
+.ad-why{display:grid;grid-template-columns:1fr 1fr;background:#fff}
+.ad-why-image{min-height:650px;position:relative;overflow:hidden}
+.ad-why-image img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover}
+.ad-why-copy{padding:clamp(50px,7vw,100px) clamp(25px,6vw,90px)}
+.ad-why-list{margin-top:35px}
+.ad-why-list article{display:flex;gap:22px;padding:19px 0;border-bottom:1px solid #e1e3e5}
+.ad-why-list b{font-size:12px;color:#b56c72;padding-top:4px}
+.ad-why-list h3{font-size:17px;margin:0 0 5px;color:var(--ad-navy)}
+.ad-why-list p{font-size:14px;line-height:1.55;margin:0;color:#64707d}
+.ad-campus-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}
+.ad-campus-grid>img{width:100%;height:510px;object-fit:cover}
+.ad-campus-side{display:grid;grid-template-rows:1fr auto;background:var(--ad-navy);color:#fff}
+.ad-campus-side>img{width:100%;height:280px;object-fit:cover}
+.ad-campus-side>div{padding:25px}
+.ad-campus-side span{font-size:10px;letter-spacing:.15em;color:var(--ad-lime);font-weight:800}
+.ad-campus-side h3{font-size:23px;line-height:1.2;margin:12px 0}
+.ad-campus-side a{color:#fff;font-size:13px;font-weight:800;text-decoration:none;border-bottom:1px solid var(--ad-coral);padding-bottom:5px}
+.ad-faq{background:#fff}
+.ad-faq-list{max-width:900px;margin-left:auto}
+.ad-faq-list details{border-bottom:1px solid #dfe2e5;padding:0}
+.ad-faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:18px;align-items:center;padding:22px 0;font-size:17px;font-weight:800;color:var(--ad-navy)}
+.ad-faq-list summary::-webkit-details-marker{display:none}
+.ad-faq-list summary span{font-size:22px;color:#b56c72}
+.ad-faq-list details[open] summary span{transform:rotate(45deg)}
+.ad-faq-list details p{font-size:15px;line-height:1.7;color:#5c6672;max-width:70ch;margin:0 0 22px}
+.ad-final-cta{padding:90px 20px;text-align:center;background:var(--ad-lime)}
+.ad-final-cta h2{margin:15px 0 28px}
+.ad-footer{padding:45px clamp(20px,7vw,110px) 25px;background:var(--ad-navy);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.ad-footer .brand img{width:145px;max-height:58px;object-fit:contain;background:#fff;padding:5px}
+.ad-footer p{font-size:13px;color:#d6dce8}
+.ad-footer-links{display:flex;flex-wrap:wrap;gap:14px 22px;align-content:center;justify-content:flex-end}
+.ad-footer-links a{font-size:13px;color:#fff;text-decoration:none}
+.ad-footer>small{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-top:18px;font-size:11px;color:#d6dce8}
+@media(max-width:900px){
+ .ad-hero{grid-template-columns:1fr;gap:28px;padding:28px 22px 48px}
+ .ad-hero-image{min-height:430px;max-height:560px}
+ .ad-hero-copy{max-width:760px;padding:0}
+ .ad-section-heading{grid-template-columns:1fr;gap:18px}
+ .ad-rankings{grid-template-columns:1fr 1fr}
+ .ad-feature-grid{grid-template-columns:1fr 1fr}
+ .ad-feature-card:last-child{grid-column:1/-1}
+ .ad-placement-grid{grid-template-columns:1fr 1fr}
+ .ad-programme-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ad-why{grid-template-columns:1fr 1fr}
+ .ad-why-image{min-height:560px}
+}
+@media(max-width:650px){
+ .admissions-page .site-header{height:68px!important;min-height:68px;padding:0 16px}
+ .admissions-page .site-header nav{display:none!important;position:absolute;top:68px;left:0;right:0;width:100%;max-height:calc(100dvh - 68px);overflow:auto;background:#f7f7f2;padding:12px 18px 20px;box-shadow:0 18px 30px rgba(16,23,44,.18);flex-direction:column;align-items:stretch;gap:0}
+ .admissions-page .site-header nav.open{display:flex!important}
+ .admissions-page .site-header nav>a{min-height:46px;display:flex;align-items:center;padding:12px 8px;border-bottom:1px solid #d9dce8;font-size:14px}
+ .admissions-page .site-header nav .nav-apply{justify-content:center;margin-top:12px}
+ .ad-hero{padding:22px 16px 42px;gap:26px}
+ .ad-hero-image{min-height:0;aspect-ratio:4/4.1;border-radius:38% 38% 3px 3px;box-shadow:9px 9px 0 var(--ad-lime)}
+ .ad-image-caption{left:12px;right:12px;bottom:12px;padding:14px}
+ .ad-image-caption strong{font-size:17px}
+ .ad-hero-copy h1{font-size:clamp(44px,12vw,62px)}
+ .ad-hero-copy>p:not(.ad-kicker){font-size:15px}
+ .ad-hero-actions{display:grid;grid-template-columns:1fr;gap:13px}
+ .ad-button{width:100%}
+ .ad-section-nav{top:68px;justify-content:flex-start;padding:13px 16px;gap:22px}
+ .ad-section-nav a{font-size:12px}
+ .ad-section{padding:58px 17px}
+ .ad-section-heading{margin-bottom:28px}
+ .ad-section h2,.ad-ranking-copy h2,.ad-recruiter-head h2,.ad-why-copy h2,.ad-final-cta h2{font-size:clamp(38px,10vw,52px)}
+ .ad-section-heading>p{font-size:15px}
+ .ad-feature-grid{grid-template-columns:1fr;gap:12px}
+ .ad-feature-card,.ad-feature-card:last-child{grid-column:auto;min-height:225px;padding:22px}
+ .ad-feature-card h3{margin-top:25px;font-size:24px}
+ .ad-rankings{grid-template-columns:1fr;gap:22px;padding:58px 18px}
+ .ad-ranking-art{min-height:290px}
+ .ad-ranking-orbit{width:240px}
+ .ad-ranking-orbit b{font-size:30px}
+ .ad-placement-grid{grid-template-columns:1fr;gap:14px}
+ .ad-placement-photo{min-height:310px}
+ .ad-placement-info{padding:20px}
+ .ad-placement-stat{padding:17px 0}
+ .ad-placement-stat span{font-size:15px}
+ .ad-recruiter-head{display:block;padding:0 18px}
+ .ad-recruiter-head h2{margin-bottom:15px}
+ .ad-recruiter-head>p:last-child{font-size:14px}
+ .ad-recruiter-track{gap:28px}
+ .ad-recruiter-track span{font-size:20px}
+ .ad-programme-grid{grid-template-columns:1fr 1fr;gap:10px}
+ .ad-programme-grid>a{min-height:225px}
+ .ad-programme-grid span,.ad-programme-grid h3{left:12px;right:12px}
+ .ad-programme-grid span{bottom:55px;font-size:9px}
+ .ad-programme-grid h3{bottom:13px;font-size:16px}
+ .ad-why{grid-template-columns:1fr}
+ .ad-why-image{min-height:0;aspect-ratio:4/3}
+ .ad-why-copy{padding:48px 18px}
+ .ad-why-list{margin-top:22px}
+ .ad-campus-grid{grid-template-columns:1fr;gap:12px}
+ .ad-campus-grid>img{height:auto;aspect-ratio:4/3}
+ .ad-campus-side{grid-template-columns:1fr 1fr;grid-template-rows:auto;align-items:stretch}
+ .ad-campus-side>img{height:100%;min-height:190px}
+ .ad-campus-side>div{padding:15px}
+ .ad-campus-side h3{font-size:18px}
+ .ad-faq-list summary{font-size:15px;padding:18px 0}
+ .ad-faq-list details p{font-size:14px}
+ .ad-final-cta{padding:62px 18px}
+ .ad-footer{grid-template-columns:1fr;padding:35px 18px 22px}
+ .ad-footer-links{justify-content:flex-start;display:grid;grid-template-columns:1fr 1fr}
+ .ad-footer>small{grid-column:auto}
+}
+@media(max-width:390px){
+ .ad-programme-grid{grid-template-columns:1fr}
+ .ad-programme-grid>a{min-height:245px}
+ .ad-campus-side{grid-template-columns:1fr}
+ .ad-campus-side>img{height:180px;min-height:0}
+}
+@media(prefers-reduced-motion:reduce){.ad-recruiter-track{animation:none!important}*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+/* PHONE-FIRST PATCH: force the admissions experience to use the full viewport */
+.admissions-page,
+.admissions-page body{width:100%;max-width:100%;margin:0}
+.admissions-page{overflow-x:hidden}
+.admissions-page *, .admissions-page *::before, .admissions-page *::after{box-sizing:border-box}
+.admissions-page img{max-width:100%;height:auto}
+.admissions-page main{width:100%;max-width:100%;overflow:clip}
+.admissions-page .utility-bar,
+.admissions-page .announcement-bar{width:100%;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-left:clamp(12px,3vw,28px);padding-right:clamp(12px,3vw,28px)}
+.admissions-page .utility-bar>div{display:flex;gap:16px;flex-wrap:wrap}
+.admissions-page .site-header{width:100%;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-left:clamp(14px,3vw,32px);padding-right:clamp(14px,3vw,32px)}
+.admissions-page .site-header .brand{display:flex;align-items:center;flex:0 1 auto;min-width:0}
+.admissions-page .site-header .brand img{display:block;width:clamp(105px,12vw,155px);max-width:100%;height:auto;max-height:54px;object-fit:contain}
+.admissions-page .site-header .menu-toggle{flex:none;cursor:pointer}
+.admissions-page .ad-hero,
+.admissions-page .ad-section,
+.admissions-page .ad-rankings,
+.admissions-page .ad-recruiters,
+.admissions-page .ad-why,
+.admissions-page .ad-final-cta,
+.admissions-page .ad-footer{width:100%;max-width:100%;min-width:0}
+.admissions-page .ad-section-heading>*,
+.admissions-page .ad-hero-copy,
+.admissions-page .ad-ranking-copy,
+.admissions-page .ad-why-copy{min-width:0}
+.admissions-page .ad-section-heading>p,
+.admissions-page .ad-hero-copy>p,
+.admissions-page .ad-ranking-copy>p,
+.admissions-page .ad-recruiter-head>p{overflow-wrap:anywhere}
+.admissions-page .ad-section-nav{scrollbar-width:none}
+.admissions-page .ad-section-nav::-webkit-scrollbar{display:none}
+.admissions-page .ad-programme-grid>a,
+.admissions-page .ad-feature-card,
+.admissions-page .ad-campus-side,
+.admissions-page .ad-placement-info{min-width:0}
+@media(max-width:760px){
+  html,body{width:100%;max-width:100%;overflow-x:hidden}
+  .admissions-page .utility-bar{padding:7px 12px;gap:6px;align-items:flex-start}
+  .admissions-page .utility-bar>span{font-size:9px;letter-spacing:.08em;white-space:nowrap}
+  .admissions-page .utility-bar>div{gap:5px 10px;justify-content:flex-end}
+  .admissions-page .utility-bar a{font-size:9px;white-space:normal}
+  .admissions-page .announcement-bar{padding:8px 12px;align-items:flex-start;flex-direction:column;gap:4px}
+  .admissions-page .announcement-bar span{font-size:10px;line-height:1.35}
+  .admissions-page .site-header{position:sticky;top:0;height:64px;min-height:64px;padding:7px 14px;background:#f7f7f2}
+  .admissions-page .site-header .brand img{width:112px;max-height:46px}
+  .admissions-page .site-header .menu-toggle{display:inline-flex!important;align-items:center;justify-content:center;gap:8px;min-width:82px;min-height:44px;padding:9px 12px;background:#17213b;color:#fff;border:0;border-radius:0;font-size:12px;font-weight:800}
+  .admissions-page .site-header nav{display:none!important;position:absolute!important;top:64px!important;left:0!important;right:0!important;width:100%!important;max-width:100%!important;max-height:calc(100dvh - 64px);overflow-y:auto;overscroll-behavior:contain;z-index:200;background:#f7f7f2;padding:8px 16px 20px;box-shadow:0 18px 30px rgba(16,23,44,.18);flex-direction:column;align-items:stretch;gap:0}
+  .admissions-page .site-header nav.open{display:flex!important}
+  .admissions-page .site-header nav>a{display:flex!important;align-items:center;justify-content:space-between;width:100%;min-height:48px;padding:12px 8px;border-bottom:1px solid #d9dce8;font-size:15px;line-height:1.35;white-space:normal}
+  .admissions-page .site-header nav .nav-apply{justify-content:center;margin:12px 0 0;padding:14px 18px;background:#17213b;color:#fff}
+  .ad-hero{display:flex;flex-direction:column;align-items:stretch;gap:24px;min-height:0;padding:20px 16px 38px}
+  .ad-hero-copy{order:1;width:100%;max-width:none;padding:4px 0 0}
+  .ad-hero-image{order:2;width:100%;min-height:0;height:auto;aspect-ratio:4/3.7;max-height:none;margin:0 7px 8px 0;border-radius:32% 32% 3px 3px;box-shadow:7px 7px 0 var(--ad-lime)}
+  .ad-hero-image>img{width:100%;height:100%;object-fit:cover}
+  .ad-image-caption{left:10px;right:10px;bottom:10px;padding:13px 14px;max-width:calc(100% - 20px)}
+  .ad-image-caption span{font-size:9px}
+  .ad-image-caption strong{font-size:16px;line-height:1.25}
+  .ad-hero-copy h1{font-size:clamp(42px,11.5vw,60px);line-height:1;letter-spacing:-.055em;margin:12px 0 16px}
+  .ad-hero-copy>p:not(.ad-kicker){font-size:16px;line-height:1.65;max-width: none;margin:0}
+  .ad-kicker{font-size:10px;line-height:1.4;letter-spacing:.13em}
+  .ad-hero-actions{display:flex;flex-direction:column;align-items:stretch;gap:12px;margin-top:22px}
+  .ad-hero-actions>*{width:100%;min-height:50px;text-align:center}
+  .ad-hero-note{font-size:12px;line-height:1.5;margin-top:20px}
+  .ad-section-nav{position:sticky;top:64px;z-index:90;width:100%;max-width:100%;justify-content:flex-start;gap:22px;padding:13px 16px;overflow-x:auto;white-space:nowrap}
+  .ad-section-nav a{flex:none;font-size:13px}
+  .ad-section{padding:54px 16px}
+  .ad-section-heading{display:flex;flex-direction:column;align-items:flex-start;gap:15px;margin-bottom:26px}
+  .ad-section h2,.ad-ranking-copy h2,.ad-recruiter-head h2,.ad-why-copy h2,.ad-final-cta h2{font-size:clamp(37px,10vw,52px);line-height:1.02;letter-spacing:-.055em}
+  .ad-section-heading>p{width:100%;max-width:none;font-size:15px;line-height:1.7;margin:0}
+  .ad-feature-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+  .ad-feature-card,.ad-feature-card:last-child{grid-column:auto;width:100%;min-height:0;padding:22px}
+  .ad-feature-card h3{font-size:25px;margin:24px 0 9px}
+  .ad-feature-card p{font-size:15px;line-height:1.65;max-width:none}
+  .ad-rankings{display:flex;flex-direction:column;align-items:stretch;gap:16px;padding:54px 16px}
+  .ad-ranking-copy>p:not(.ad-kicker){font-size:15px;line-height:1.7}
+  .ad-ranking-art{width:100%;min-height:270px;overflow:hidden}
+  .ad-ranking-orbit{width:min(235px,68vw);box-shadow:0 0 0 18px rgba(184,166,255,.08),0 0 0 38px rgba(255,107,98,.08)}
+  .ad-ranking-orbit b{font-size:28px}
+  .ad-ranking-sticker{right:4%;bottom:4%;font-size:11px;padding:13px}
+  .ad-placement-grid{display:flex;flex-direction:column;gap:12px}
+  .ad-placement-photo{width:100%;min-height:0;height:auto;aspect-ratio:4/3}
+  .ad-placement-photo img{width:100%;height:100%;object-fit:cover}
+  .ad-placement-photo>div{left:16px;right:16px;bottom:16px}
+  .ad-placement-photo strong{font-size:23px}
+  .ad-placement-info{width:100%;padding:18px}
+  .ad-placement-stat{gap:14px;padding:17px 0}
+  .ad-placement-stat strong{font-size:29px}
+  .ad-placement-stat span{font-size:15px;line-height:1.4}
+  .ad-recruiters{padding:52px 0 44px}
+  .ad-recruiter-head{display:block;padding:0 16px}
+  .ad-recruiter-head h2{margin:12px 0}
+  .ad-recruiter-head>p:last-child{font-size:14px;line-height:1.65}
+  .ad-recruiter-window{margin-top:25px;padding:20px 0}
+  .ad-recruiter-track{gap:28px;animation-duration:30s}
+  .ad-recruiter-track span{font-size:20px}
+  .ad-programmes{padding-left:16px;padding-right:16px}
+  .ad-programme-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-bottom:24px}
+  .ad-programme-grid>a{width:100%;min-height:0;aspect-ratio:4/3}
+  .ad-programme-grid img{width:100%;height:100%;object-fit:cover}
+  .ad-programme-grid span{left:16px;right:16px;bottom:58px;font-size:10px}
+  .ad-programme-grid h3{left:16px;right:16px;bottom:16px;font-size:20px;line-height:1.2}
+  .ad-why{display:flex;flex-direction:column;width:100%}
+  .ad-why-image{width:100%;min-height:0;height:auto;aspect-ratio:4/3}
+  .ad-why-image img{width:100%;height:100%;object-fit:cover}
+  .ad-why-copy{width:100%;padding:48px 16px}
+  .ad-why-list{margin-top:22px}
+  .ad-why-list article{gap:15px;padding:17px 0}
+  .ad-why-list h3{font-size:16px;line-height:1.35}
+  .ad-why-list p{font-size:14px;line-height:1.6}
+  .ad-campus-grid{display:flex;flex-direction:column;gap:12px}
+  .ad-campus-grid>img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .ad-campus-side{display:flex;flex-direction:column;width:100%}
+  .ad-campus-side>img{width:100%;height:auto;min-height:0;aspect-ratio:16/9;object-fit:cover}
+  .ad-campus-side>div{padding:20px}
+  .ad-campus-side h3{font-size:21px;line-height:1.25}
+  .ad-campus-side a{display:inline-block;min-height:42px;padding-top:8px}
+  .ad-faq-list{width:100%;max-width:none;margin:0}
+  .ad-faq-list summary{font-size:16px;line-height:1.4;gap:12px;padding:18px 0}
+  .ad-faq-list summary span{flex:none}
+  .ad-faq-list details p{font-size:15px;line-height:1.7}
+  .ad-final-cta{padding:58px 16px}
+  .ad-final-cta h2{margin:14px 0 24px}
+  .ad-footer{display:flex;flex-direction:column;gap:22px;padding:34px 16px 22px}
+  .ad-footer-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;justify-content:stretch}
+  .ad-footer-links a{font-size:14px;line-height:1.4}
+  .ad-footer>small{font-size:11px;line-height:1.6}
+}
+@media(max-width:390px){
+  .admissions-page .utility-bar{align-items:flex-start}
+  .admissions-page .utility-bar>div{max-width:65%}
+  .ad-hero-copy h1{font-size:42px}
+  .ad-section{padding-left:14px;padding-right:14px}
+  .ad-rankings{padding-left:14px;padding-right:14px}
+  .ad-footer-links{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ .ad-recruiter-track{animation:none!important}
+ .admissions-page *, .admissions-page *::before, .admissions-page *::after{scroll-behavior:auto!important;transition-duration:.01ms!important}
+}

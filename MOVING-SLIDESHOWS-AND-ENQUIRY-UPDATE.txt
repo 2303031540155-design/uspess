@@ -1,0 +1,36 @@
+MOVING SLIDESHOWS, FACULTY, RECRUITERS AND ENQUIRY
+=================================================
+
+This update follows the motion and page-flow shown in the user's uploaded screen recording.
+
+Added:
+1. Recruiter/company marquee
+   - Continuously moving company wordmarks.
+   - Uses company names that appear in UPES published placement information.
+   - Pauses on hover.
+2. Faculty profile carousel
+   - Four profiles from the official UPES faculty directory.
+   - Official portrait image URLs and profile links.
+   - Previous/next controls, responsive cards, touch swipe and progress indicator.
+3. Full-width campus image filmstrip
+   - Wide horizontal moving campus photographs.
+   - Pauses on hover.
+4. Full-width enquiry section
+   - Two-column university pitch and enquiry form.
+   - Required name, email, mobile, programme level, interest and consent fields.
+   - Client-side validation and success state.
+   - The demo form does not send/store information. Connect to authorised UPES CRM/API
+     before production.
+5. Faculty added to navigation; enquiry links route to the enquiry section.
+
+No AI-generated images have been added. Existing local campus photos are reused for the
+moving filmstrip. Faculty portraits are loaded from the official UPES CDN and link to
+official faculty profiles. Those portraits require an internet connection.
+
+Quality checks:
+- No duplicate HTML IDs.
+- No broken internal anchor links.
+- No missing local asset references.
+- Inline JavaScript and main JS syntax checks passed.
+
+Run index.html using Live Server from this extracted project folder.

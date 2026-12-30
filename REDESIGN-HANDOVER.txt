@@ -1,0 +1,26 @@
+UPES WEBSITE EXPERIENCE REDESIGN
+
+This is an independent front-end website concept. It is not an official UPES website or admissions system.
+
+What changed in this pass:
+- Reworked the homepage hero visual treatment with deeper plum overlays, clearer hierarchy, stronger image framing and more deliberate action layout.
+- Added an interactive interest-led academic discovery tool with six choices and contextual image/text recommendations. Selecting a recommendation takes the visitor to the programme finder with a relevant search prefilled.
+- Added a more editorial visual system for the pinboard, programme cards, industry section, navigation and section headings.
+- Added responsive layouts for the interest finder and hero, including small-phone adjustments.
+- Fixed two pinboard links that pointed to non-existent events.html and admissions.html pages.
+- Matched hero slideshow indicator count to the five slides.
+
+Existing tools retained include the programme finder, academic filters, compare/shortlist controls, admissions planner, scholarship checker, placement story filters, pinboard saves, image viewer, FAQs, event section and campus slideshows.
+
+Validation performed:
+- Six HTML pages present.
+- No duplicate IDs detected.
+- No missing local image assets detected.
+- No missing local HTML page targets detected.
+- CSS parsed without errors.
+- js/script.js passed node --check.
+
+Important:
+- Current admissions form is a front-end demo that prepares an email; it is not connected to a CRM.
+- Event dates, scholarship terms, programme availability and outcome figures must be checked against official UPES sources before public use.
+- Some official UPES images/videos may require internet access and remain subject to their respective usage permissions.

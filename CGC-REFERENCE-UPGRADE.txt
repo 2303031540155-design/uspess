@@ -1,0 +1,31 @@
+UPES WEBSITE - CGC REFERENCE FEATURE UPGRADE
+
+This update adapts useful patterns from the CGC University all-courses page to this independent UPES website concept.
+
+Added:
+1. Searchable programme finder with undergraduate, postgraduate and doctoral filters.
+2. Industry-connect model explaining co-design, co-develop, co-deliver and co-certify.
+3. Links to official UPES IBM, KPMG and EY India collaboration pages.
+4. Scholarship pathways overview covering merit, entrance examination, Jyoti freeship, sports, domicile and postgraduate fellowship routes.
+5. Clear note that 2027-28 scholarship details are yet to be announced, with links to the official policy.
+6. Navigation shortcuts to the new sections.
+
+Existing placements, alumni stories, facilities, sports, labs, research, rankings and admissions content were retained.
+
+Important:
+- This is an independent student website concept, not the official UPES website.
+- No CGC University placement statistics, scholarship percentages, partner claims or rankings have been copied.
+- Programme details and scholarship rules change by academic year. Official UPES pages are linked for current information.
+- Some UPES partner programmes have specific eligibility and benefits. Partnership cards link to official detail pages and do not imply that every student receives the same experience.
+- The course finder is an overview of academic areas, not an exhaustive course catalogue.
+
+To run: Open index.html in a browser or use VS Code Live Server.
+
+
+CGC-REFERENCE INSPIRED HOMEPAGE UPDATE (30 DEC 2026)
+- Added a moving industry-name strip, clearly labelled as illustrative and not a current UPES recruiter list.
+- Added scholarship route cards linking to official UPES scholarship information; no unverified amounts or percentages are stated.
+- Added an accessible native programme accordion, student experience banner, industry-readiness cards, facilities showcase and student/alumni story links.
+- Used the existing bundled image assets and the existing plum/white palette; no CGC external image assets were hotlinked.
+- Added responsive layouts for mobile and reduced-motion support.
+- The screenshots showed a collapsed DOM outline, not full page source. These sections are adaptations of the visible structure, not a verbatim copy of hidden HTML/CSS/JS.

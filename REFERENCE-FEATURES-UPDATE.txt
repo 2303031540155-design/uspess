@@ -1,0 +1,22 @@
+REFERENCE FEATURES UPDATE
+
+This independent UPES website concept adapts useful higher-education website patterns from the eight user-provided references. It does not copy their source code, branding, logos, institutional claims, statistics or protected content.
+
+Existing integrated areas include:
+- Programme discovery and study-level filters
+- Academic school discovery and shortlist comparison
+- Admissions roadmap and official application links
+- Scholarship information and readiness guidance
+- Placement context, recruiter highlights and alumni stories
+- Campus galleries, campus life, sports and cultural events
+- Research, innovation, entrepreneurship and global opportunities
+- News and events filters, student support, FAQs and responsive navigation
+- Campus and university slideshows
+
+New in this update:
+- Admissions planner with study-level, qualification and entrance-test selectors
+- Dynamic application preparation checklist
+- Clear links to official UPES admissions and scholarship information
+- Three image-led cards connecting programme discovery, campus experience and application preparation
+
+The admissions planner runs in the browser only. It does not submit, store or transmit personal information and it is not an admission eligibility decision. Verify all programme-specific eligibility, fees, deadlines, scholarships and application details through official UPES channels.

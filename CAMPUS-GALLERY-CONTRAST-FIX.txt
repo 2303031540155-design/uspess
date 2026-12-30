@@ -1,0 +1,21 @@
+CAMPUS GALLERY CONTRAST FIX
+===========================
+
+Fixed the campus architecture gallery captions on campus.html:
+- Headings are now solid white with stronger weight and text shadow.
+- Descriptions are near-white and readable.
+- Numbered section labels use lavender.
+- A stronger bottom gradient overlay improves contrast on bright and dark photographs.
+- Hover and mobile styles are retained.
+
+This is a targeted CSS fix using more specific selectors to override the older generic
+architecture-card heading and paragraph rules that were forcing dark text.
+
+All 11 HTML pages were checked for duplicate IDs and missing local file references.
+Inline JavaScript and the main JavaScript file passed Node syntax checks.
+CSS brace counts match.
+
+Installation:
+Extract this ZIP into a new folder and open index.html with Live Server.
+If the old page remains visible, stop Live Server, open the new folder, restart Live Server,
+and hard refresh the browser with Ctrl+Shift+R.
